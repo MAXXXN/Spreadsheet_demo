@@ -1,0 +1,13 @@
+task_id: dbg_003_debt_model_audit
+category: Debugging
+template: debt_model_audit
+seed: 203
+difficulty:
+  sheet_count: 11
+  root_errors: 10
+  metamorphic_tests: 4
+error_injections:
+  - average_balance_formula_error
+  - absolute_reference_drift
+  - cash_sweep_priority_error
+  - covenant_denominator_error

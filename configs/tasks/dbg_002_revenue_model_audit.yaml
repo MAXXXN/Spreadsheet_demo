@@ -1,0 +1,13 @@
+task_id: dbg_002_revenue_model_audit
+category: Debugging
+template: revenue_model_audit
+seed: 202
+difficulty:
+  sheet_count: 11
+  root_errors: 10
+  metamorphic_tests: 4
+error_injections:
+  - lookup_segment_mismatch
+  - period_shift
+  - double_count_expansion
+  - hardcoded_retention

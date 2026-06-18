@@ -1,0 +1,18 @@
+task_id: fm_002_saas_cohort
+category: Financial Modeling
+template: saas_cohort_model
+seed: 102
+difficulty:
+  sheet_count: 13
+  target_edit_cells: 1350
+  metamorphic_tests: 4
+degradation:
+  blank_modules:
+    - monthly_cohorts
+    - arr_bridge
+    - cohort_retention
+    - mrr_bridge
+    - arr_forecast
+    - expansion_sensitivity
+    - operating_detail
+    - scenario_cases

@@ -1,0 +1,18 @@
+task_id: fm_004_segment_fx
+category: Financial Modeling
+template: segment_forecast_fx
+seed: 104
+difficulty:
+  sheet_count: 13
+  target_edit_cells: 1400
+  metamorphic_tests: 4
+degradation:
+  blank_modules:
+    - regional_fx_model
+    - fx_translation_model
+    - regional_revenue
+    - fx_translation
+    - consolidated_income_statement
+    - scenario_bridge
+    - operating_detail
+    - scenario_cases

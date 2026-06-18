@@ -1,0 +1,16 @@
+task_id: fm_001_three_statement_dcf
+category: Financial Modeling
+template: three_statement_dcf
+seed: 101
+difficulty:
+  sheet_count: 11
+  target_edit_cells: 1100
+  metamorphic_tests: 4
+degradation:
+  blank_modules:
+    - debt_schedule_forecast
+    - fcff_bridge
+    - terminal_value
+    - sensitivity_table
+    - operating_detail
+    - scenario_cases

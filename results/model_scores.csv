@@ -1,0 +1,4 @@
+job_dir,agent,dataset,n_trials,n_errors,mean,started_at,finished_at
+jobs/2026-06-17__17-06-59,oracle,SpreadsheetEval,10,0,1.0,2026-06-17T17:07:00.987815,2026-06-17T17:09:38.958772
+jobs/2026-06-17__17-09-52,nop,SpreadsheetEval,10,0,0.0,2026-06-17T17:09:52.527091,2026-06-17T17:10:59.544180
+jobs/codex-gpt55-20260617-frontier-debian-retry,codex,gpt-5.5__SpreadsheetEval,10,0,0.0,2026-06-17T17:11:32.363076,2026-06-17T18:26:22.004004

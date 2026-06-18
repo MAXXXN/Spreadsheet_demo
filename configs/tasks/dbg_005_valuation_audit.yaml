@@ -1,0 +1,13 @@
+task_id: dbg_005_valuation_audit
+category: Debugging
+template: valuation_audit
+seed: 205
+difficulty:
+  sheet_count: 11
+  root_errors: 10
+  metamorphic_tests: 4
+error_injections:
+  - wacc_component_mismatch
+  - terminal_growth_wrong_case
+  - ev_to_equity_bridge_error
+  - sensitivity_table_offset

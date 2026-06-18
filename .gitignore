@@ -1,0 +1,20 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local research/reference material.
+tmp/
+
+# Runtime outputs.
+jobs/
+trials/
+logs/
+
+# Local secrets and machine-specific config.
+.env
+.env.*

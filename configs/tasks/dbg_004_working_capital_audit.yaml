@@ -1,0 +1,13 @@
+task_id: dbg_004_working_capital_audit
+category: Debugging
+template: working_capital_audit
+seed: 204
+difficulty:
+  sheet_count: 11
+  root_errors: 10
+  metamorphic_tests: 4
+error_injections:
+  - range_omits_year
+  - subtotal_double_count
+  - hardcoded_days_sales_outstanding
+  - sign_convention_error

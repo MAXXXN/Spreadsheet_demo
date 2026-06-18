@@ -1,0 +1,18 @@
+dataset_id: SpreadsheetEval
+output_dir: SpreadsheetEval
+base_seed: 1000
+fixtures:
+  company_panel: fixtures/normalized/company_panel.csv
+  macro_panel: fixtures/normalized/macro_panel.csv
+tasks:
+  - configs/tasks/fm_001_three_statement_dcf.yaml
+  - configs/tasks/fm_002_saas_cohort.yaml
+  - configs/tasks/fm_003_debt_covenant.yaml
+  - configs/tasks/fm_004_segment_fx.yaml
+  - configs/tasks/fm_005_comps_sensitivity.yaml
+  - configs/tasks/dbg_001_three_statement_audit.yaml
+  - configs/tasks/dbg_002_revenue_model_audit.yaml
+  - configs/tasks/dbg_003_debt_model_audit.yaml
+  - configs/tasks/dbg_004_working_capital_audit.yaml
+  - configs/tasks/dbg_005_valuation_audit.yaml
+

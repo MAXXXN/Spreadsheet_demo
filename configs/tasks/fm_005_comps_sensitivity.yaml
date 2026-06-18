@@ -1,0 +1,18 @@
+task_id: fm_005_comps_sensitivity
+category: Financial Modeling
+template: comps_sensitivity_valuation
+seed: 105
+difficulty:
+  sheet_count: 13
+  target_edit_cells: 1250
+  metamorphic_tests: 4
+degradation:
+  blank_modules:
+    - peer_comps_table
+    - comps_valuation_bridge
+    - peer_multiples
+    - percentile_selection
+    - valuation_bridge
+    - two_way_sensitivity
+    - operating_detail
+    - scenario_cases

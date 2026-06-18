@@ -1,0 +1,13 @@
+task_id: dbg_001_three_statement_audit
+category: Debugging
+template: three_statement_audit
+seed: 201
+difficulty:
+  sheet_count: 11
+  root_errors: 10
+  metamorphic_tests: 4
+error_injections:
+  - cash_flow_depreciation_sign
+  - retained_earnings_link_break
+  - debt_interest_period_shift
+  - terminal_growth_wrong_scenario

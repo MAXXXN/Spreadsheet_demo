@@ -1,0 +1,14 @@
+{
+  "agent": "codex",
+  "model": "gpt-5.5",
+  "dataset": "SpreadsheetEval",
+  "effective_trials": 10,
+  "effective_pass_at_1": 0.0,
+  "passed_tasks": 0,
+  "failed_tasks": 10,
+  "source_jobs": [
+    "jobs/codex-gpt55-20260617-frontier-debian-retry"
+  ],
+  "exceptions": 0,
+  "note": "Full fresh Harbor run completed all 10 tasks with zero exceptions; no retry substitution is used."
+}

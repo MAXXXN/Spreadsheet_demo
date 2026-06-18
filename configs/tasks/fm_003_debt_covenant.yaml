@@ -1,0 +1,16 @@
+task_id: fm_003_debt_covenant
+category: Financial Modeling
+template: debt_schedule_covenant
+seed: 103
+difficulty:
+  sheet_count: 11
+  target_edit_cells: 1100
+  metamorphic_tests: 4
+degradation:
+  blank_modules:
+    - debt_waterfall
+    - cash_sweep
+    - interest_circularity
+    - covenant_dashboard
+    - operating_detail
+    - scenario_cases

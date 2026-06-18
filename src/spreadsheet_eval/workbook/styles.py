@@ -1,0 +1,7 @@
+"""Workbook style constants."""
+
+HEADER_FILL = "D9EAF7"
+INPUT_FILL = "FFF2CC"
+OUTPUT_FILL = "E2F0D9"
+ERROR_FILL = "F4CCCC"
+
